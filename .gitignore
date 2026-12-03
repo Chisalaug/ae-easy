@@ -1,0 +1,17 @@
+node_modules/
+logs/
+data/
+*.log
+*.log.err
+.DS_Store
+Thumbs.db
+*.tmp
+*.aee_*.mp4
+.aee_render.log*
+.env
+.npmrc
+*.aep
+*.mp4
+*.aegraphic
+.idea/
+.vscode/

@@ -1,0 +1,27 @@
+{
+  "name": "ae-easy",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "AE EASY - After Effects translator + controller for AI agents (MCP / HTTP / CLI)",
+  "bin": {
+    "aee": "bin/aee.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node node_modules/typescript/bin/tsc",
+    "start": "node build/gateway/main.js --mcp",
+    "http": "node build/gateway/main.js --http",
+    "typecheck": "node node_modules/typescript/bin/tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "~1.9.0",
+    "zod": "^3.22.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.6.3"
+  }
+}
